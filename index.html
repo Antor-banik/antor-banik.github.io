@@ -1,226 +1,541 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Antor Banik's personal portfolio showcasing education, experience, projects, and development journey.">
     <title>Antor Banik | Personal Portfolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
-<header>
-    <nav class="navbar container">
-        <a href="#" class="logo">Antor<span>.</span></a>
 
-        <ul class="nav-links">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
-</header>
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Antor<span>.</span></a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
     <main>
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Welcome to my personal portfolio website.</p>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="hero-greeting">HELLO, I'M</p>
+                <h1>Antor Banik</h1>
+
+                <h2><span id="typing-text"></span></h2>
+
+                <p class="hero-description">
+                    A Computer Science and Engineering student interested in
+                    technology, software development, and problem-solving.
+                    I enjoy learning new things and building practical projects.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">View My Projects</a>
+                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://github.com/Antor-banik" target="_blank" rel="noopener noreferrer">GitHub</a>
+                    <a href="https://www.linkedin.com/in/antor-banik-008834363/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+             <img src="antor.jpg" alt="Antor Banik">
+            </div>
         </section>
 
-<section class="skills container" id="skills">
-    <div class="section-heading">
-        <p>WHAT I KNOW</p>
-        <h2>My Skills</h2>
-    </div>
+        <section class="about section" id="about">
+            <div class="section-heading">
+                <p>GET TO KNOW ME</p>
+                <h2>About <span>Me</span></h2>
+            </div>
 
-    <div class="skills-grid">
-        <div class="skill-card">
-            <h3>Programming</h3>
-            <p>C, C++, Python</p>
-        </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who I Am</h3>
 
-        <div class="skill-card">
-            <h3>Web Development</h3>
-            <p>HTML, CSS, JavaScript</p>
-        </div>
+                    <p>
+                        I am Antor Banik, a Computer Science and Engineering
+                        student at Northern University Bangladesh. I enjoy
+                        learning about technology and developing my knowledge
+                        through practical work.
+                    </p>
 
-        <div class="skill-card">
-            <h3>Machine Learning</h3>
-            <p>Scikit-learn, Pandas, NumPy</p>
-        </div>
+                    <p>
+                        I am interested in software development, web development,
+                        artificial intelligence, and machine learning. I like
+                        exploring different areas of technology and building
+                        projects as I continue learning.
+                    </p>
 
-        <div class="skill-card">
-            <h3>Tools & Platforms</h3>
-            <p>Git, GitHub, Google Colab</p>
-        </div>
-    </div>
-</section>
+                    <p>
+                        My goal is to become a skilled technology professional,
+                        keep improving my knowledge, and create useful solutions
+                        through technology.
+                    </p>
 
+                    <p>
+                        Outside academics, I enjoy travelling and exploring
+                        hills and mountains.
+                    </p>
+                </div>
 
-       
-<section class="projects container" id="projects">
-    <div class="section-heading">
-        <p>MY RECENT WORK</p>
-        <h2>Featured Projects</h2>
-    </div>
+                <div class="about-info">
+                    <div class="info-card">
+                        <h4>Full Name</h4>
+                        <p>Antor Banik</p>
+                    </div>
 
-    <div class="projects-grid">
+                    <div class="info-card">
+                        <h4>Professional Title</h4>
+                        <p>CSE Student | Aspiring Software Developer</p>
+                    </div>
 
-        <div class="project-card">
-            <h3>Student Dropout Prediction</h3>
-            <p>
-                A machine learning project that predicts student
-                academic outcomes using classification algorithms.
-            </p>
-            <span>Python · Machine Learning · Scikit-learn</span>
-            <a href="https://github.com/Antor-banik/student-dropout-prediction" target="_blank">View on GitHub →</a>
-        </div>
+                    <div class="info-card">
+                        <h4>Degree</h4>
+                        <p>B.Sc. in Computer Science & Engineering</p>
+                    </div>
 
-        <div class="project-card">
-            <h3>Disaster Relief Distribution Tracker</h3>
-            <p>
-                A Python-based system designed to track and
-                manage disaster relief distribution.
-            </p>
-            <span>Python · Management System</span>
-            <a href="https://github.com/Antor-banik/Disaster-Relief-Distribution-Tracker" target="_blank">View on GitHub →</a>
-        </div>
+                    <div class="info-card">
+                        <h4>University</h4>
+                        <p>Northern University Bangladesh</p>
+                    </div>
 
-        <div class="project-card">
-            <h3>Tic-Tac-Toe AI</h3>
-            <p>
-                A classic Tic-Tac-Toe game featuring an AI opponent
-                developed using the Minimax algorithm.
-            </p>
-            <span>C++ · Artificial Intelligence · Minimax</span>
-            <a href="https://github.com/Antor-banik/Tic-tac-toe" target="_blank">View on GitHub →</a>
-        </div>
+                    <div class="info-card">
+                        <h4>Location</h4>
+                        <p>Dhaka, Bangladesh</p>
+                    </div>
 
-        <div class="project-card">
-            <h3>MessMate</h3>
-            <p>
-                A Smart Bachelor Mess Management System
-                designed to simplify mess management.
-            </p>
-            <span>CSS · Web Development</span>
-            <a href="https://github.com/Antor-banik/MessMate" target="_blank">View on GitHub →</a>
-        </div>
+                    <div class="info-card">
+                        <h4>Graduation</h4>
+                        <p>Expected 2027</p>
+                    </div>
 
-        <div class="project-card">
-            <h3>Heart Failure Prediction</h3>
-            <p>
-                A machine learning project focused on predicting
-                heart failure outcomes using patient data.
-            </p>
-            <span>Python · Machine Learning</span>
-            <a href="https://github.com/Antor-banik/heart-failure-prediction" target="_blank">View on GitHub →</a>
-        </div>
+                    <div class="info-card">
+                        <h4>Career Interests</h4>
+                        <p>Software Development, AI & ML</p>
+                    </div>
 
-        <div class="project-card">
-            <h3>Personal Portfolio Website</h3>
-            <p>
-                My personal portfolio website showcasing
-                my skills, projects, and development journey.
-            </p>
-            <span>HTML · CSS · JavaScript</span>
-            <a href="https://github.com/Antor-banik/antor-banik.github.io" target="_blank">View on GitHub →</a>
-        </div>
+                    <div class="info-card">
+                        <h4>Personal Interests</h4>
+                        <p>Travelling & Exploring Hills</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-    </div>
-</section>
+        <section class="skills section" id="skills">
+            <div class="section-heading">
+                <p>WHAT I WORK WITH</p>
+                <h2>My <span>Skills</span></h2>
+            </div>
 
-       
-<section class="contact container" id="contact">
-    <div class="section-heading">
-        <p>LET'S CONNECT</p>
-        <h2>Contact Me</h2>
-    </div>
+            <div class="skills-container">
+                <div class="skill-card">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-list">
+                        <span>C</span>
+                        <span>C++</span>
+                        <span>Python</span>
+                    </div>
+                </div>
 
-    <div class="contact-content">
-        <h3>Have a project in mind?</h3>
+                <div class="skill-card">
+                    <h3>Web Development</h3>
+                    <div class="skill-list">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
 
-        <p>
-            Feel free to reach out if you want to discuss
-            technology, collaboration, or opportunities.
-        </p>
+                <div class="skill-card">
+                    <h3>Machine Learning</h3>
+                    <div class="skill-list">
+                        <span>Scikit-learn</span>
+                        <span>Pandas</span>
+                        <span>NumPy</span>
+                    </div>
+                </div>
 
-        <div class="contact-links">
-            <a href="mailto:antorbdgx@gmail.com">Email Me</a>
+                <div class="skill-card">
+                    <h3>Tools & Platforms</h3>
+                    <div class="skill-list">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                        <span>VS Code</span>
+                        <span>Google Colab</span>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-            <a href="https://github.com/Antor-banik" target="_blank">
-                GitHub Profile
-            </a>
-        </div>
-    </div>
-</section>
+        <section class="projects section" id="projects">
+            <div class="section-heading">
+                <p>MY RECENT WORK</p>
+                <h2>Featured <span>Projects</span></h2>
+            </div>
 
-        <section class="hero container" id="home">
-    <div class="hero-content">
-        <p class="hero-subtitle">HELLO, I'M</p>
+            <div class="project-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="machine-learning">Machine Learning</button>
+                <button class="filter-btn" data-filter="python">Python</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="cpp">C++</button>
+            </div>
 
-        <h1>Antor Banik</h1>
+            <div class="projects-container">
 
-        <h2>CSE Student & Aspiring Developer</h2>
+                <div class="project-card" data-category="machine-learning">
+                    <div class="project-content">
+                        <span class="project-category">Machine Learning</span>
+                        <h3>Student Dropout Prediction</h3>
+                        <p>A multi-class machine learning project that predicts student academic outcomes as Dropout, Enrolled, or Graduate.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Scikit-learn</span>
+                            <span>Pandas</span>
+                        </div>
+                        <a href="https://github.com/Antor-banik/student-dropout-prediction" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
+                    </div>
+                </div>
 
-        <p class="hero-description">
-            I am passionate about programming, machine learning,
-            and building practical solutions through technology.
-        </p>
+                <div class="project-card" data-category="python">
+                    <div class="project-content">
+                        <span class="project-category">Python</span>
+                        <h3>Disaster Relief Distribution Tracker</h3>
+                        <p>A Python-based project focused on tracking and managing disaster relief distribution activities.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                        </div>
+                        <a href="https://github.com/Antor-banik/Disaster-Relief-Distribution-Tracker" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
+                    </div>
+                </div>
 
-        <div class="hero-buttons">
-            <a href="#projects" class="btn primary-btn">View My Projects</a>
-            <a href="#contact" class="btn secondary-btn">Contact Me</a>
-        </div>
-    </div>
-</section>
+                <div class="project-card" data-category="cpp">
+                    <div class="project-content">
+                        <span class="project-category">C++</span>
+                        <h3>Tic-Tac-Toe AI</h3>
+                        <p>A Tic-Tac-Toe game featuring an AI opponent using the Minimax algorithm.</p>
+                        <div class="project-tech">
+                            <span>C++</span>
+                            <span>Minimax</span>
+                        </div>
+                        <a href="https://github.com/Antor-banik/Tic-tac-toe" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
+                    </div>
+                </div>
 
-<section class="about container" id="about">
-    <div class="section-heading">
-        <p>GET TO KNOW ME</p>
-        <h2>About Me</h2>
-    </div>
+                <div class="project-card" data-category="web">
+                    <div class="project-content">
+                        <span class="project-category">Web Development</span>
+                        <h3>MessMate</h3>
+                        <p>A Smart Bachelor Mess Management System designed to organize and simplify mess-related activities.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                        </div>
+                        <a href="https://github.com/Antor-banik/MessMate" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
+                    </div>
+                </div>
 
-    <div class="about-content">
-        <h3>I'm Antor Banik</h3>
+                <div class="project-card" data-category="machine-learning">
+                    <div class="project-content">
+                        <span class="project-category">Machine Learning</span>
+                        <h3>Heart Failure Prediction</h3>
+                        <p>A healthcare classification project exploring machine learning techniques for heart failure prediction.</p>
+                        <div class="project-tech">
+                            <span>Python</span>
+                            <span>Machine Learning</span>
+                        </div>
+                        <a href="https://github.com/Antor-banik" target="_blank" rel="noopener noreferrer" class="project-link">View GitHub →</a>
+                    </div>
+                </div>
 
-        <p>
-            I am a Computer Science and Engineering student
-            with a strong interest in software development,
-            machine learning, and problem-solving.
-        </p>
+                <div class="project-card" data-category="web">
+                    <div class="project-content">
+                        <span class="project-category">Web Development</span>
+                        <h3>Personal Portfolio</h3>
+                        <p>My personal portfolio website showcasing my education, projects, and learning journey.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="https://github.com/Antor-banik/antor-banik.github.io" target="_blank" rel="noopener noreferrer" class="project-link">View Project →</a>
+                    </div>
+                </div>
 
-        <p>
-            I enjoy learning new technologies and building
-            practical projects that help me improve my skills.
-            I am continuously exploring new opportunities
-            to grow as a developer.
-        </p>
-    </div>
-</section>
+            </div>
+        </section>
+
+        <section class="experience section" id="experience">
+            <div class="section-heading">
+                <p>MY PROFESSIONAL JOURNEY</p>
+                <h2>Work <span>Experience</span></h2>
+            </div>
+
+            <div class="experience-container">
+                <div class="experience-card">
+                    <span class="experience-date">January 2026 – Present</span>
+                    <h3>Content Moderator</h3>
+                    <h4>Genex Infosys Limited</h4>
+                    <div class="experience-details">
+                        <span>Part-time</span>
+                        <span>On-site</span>
+                        <span>Dhaka, Bangladesh</span>
+                    </div>
+                    <div class="experience-skills">
+                        <span>Analytical Skills</span>
+                        <span>Online Moderation</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="education section" id="education">
+            <div class="section-heading">
+                <p>MY ACADEMIC JOURNEY</p>
+                <h2>My <span>Education</span></h2>
+            </div>
+
+            <div class="education-container">
+                <div class="education-card">
+                    <span class="education-date">Currently Studying</span>
+                    <h3>B.Sc. in Computer Science & Engineering</h3>
+                    <h4>Northern University Bangladesh</h4>
+                    <p>Dhaka, Bangladesh</p>
+                    <p>Expected Graduation: 2027</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="interests section" id="interests">
+            <div class="section-heading">
+                <p>BEYOND TECHNOLOGY</p>
+                <h2>Personal <span>Interests</span></h2>
+            </div>
+
+            <div class="interests-container">
+                <div class="interest-card">
+                    <h3>Travelling</h3>
+                    <p>I enjoy discovering new places, experiencing different environments, and learning from new experiences.</p>
+                </div>
+
+                <div class="interest-card">
+                    <h3>Hills & Mountains</h3>
+                    <p>Exploring hills and mountains is one of my favorite interests, especially enjoying nature and scenic landscapes.</p>
+                </div>
+
+                <div class="interest-card">
+                    <h3>Technology</h3>
+                    <p>I enjoy exploring new technologies, learning programming, and building practical projects.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact section" id="contact">
+            <div class="section-heading">
+                <p>LET'S CONNECT</p>
+                <h2>Contact <span>Me</span></h2>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Get In Touch</h3>
+                    <p>Have a question, project idea, or opportunity? Feel free to reach out.</p>
+
+                    <div class="contact-item">
+                        <h4>Email</h4>
+                        <a href="mailto:antorbdgx@gmail.com">antorbdgx@gmail.com</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <h4>GitHub</h4>
+                        <a href="https://github.com/Antor-banik" target="_blank" rel="noopener noreferrer">github.com/Antor-banik</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <h4>LinkedIn</h4>
+                        <a href="https://www.linkedin.com/in/antor-banik-008834363/" target="_blank" rel="noopener noreferrer">linkedin.com/in/antor-banik</a>
+                    </div>
+
+                    <div class="contact-item">
+                        <h4>Location</h4>
+                        <p>Dhaka, Bangladesh</p>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <input type="text" id="contact-name" placeholder="Your Name" required>
+                    <input type="email" id="contact-email" placeholder="Your Email" required>
+                    <input type="text" id="contact-subject" placeholder="Subject" required>
+                    <textarea id="contact-message" rows="6" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn primary-btn">Send Message</button>
+                </form>
+            </div>
+        </section>
 
     </main>
 
-<footer class="footer">
-    <div class="container footer-content">
-        <h3>Antor<span>.</span></h3>
+    <footer>
+        <p>© <span id="current-year"></span> Antor Banik. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
 
-        <p>
-            Building my skills, exploring technology,
-            and creating meaningful projects.
-        </p>
+    <button id="back-to-top" aria-label="Back to top">↑</button>
 
-        <div class="footer-links">
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
+    <script>
+        const typingText = document.getElementById("typing-text");
 
-        <div class="footer-bottom">
-            <p>© 2026 Antor Banik. All Rights Reserved.</p>
-        </div>
-    </div>
-</footer>
+        const words = [
+            "CSE Student",
+            "Aspiring Software Developer",
+            "Machine Learning Enthusiast",
+            "Technology Explorer"
+        ];
+
+        let wordIndex = 0;
+        let charIndex = 0;
+        let deleting = false;
+
+        function typeEffect() {
+            const currentWord = words[wordIndex];
+
+            if (deleting) {
+                typingText.textContent = currentWord.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typingText.textContent = currentWord.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let delay = deleting ? 50 : 100;
+
+            if (!deleting && charIndex === currentWord.length) {
+                deleting = true;
+                delay = 1500;
+            } else if (deleting && charIndex === 0) {
+                deleting = false;
+                wordIndex = (wordIndex + 1) % words.length;
+                delay = 400;
+            }
+
+            setTimeout(typeEffect, delay);
+        }
+
+        typeEffect();
+
+        const menuToggle = document.getElementById("menu-toggle");
+        const navLinks = document.getElementById("nav-links");
+
+        menuToggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+            menuToggle.classList.toggle("active");
+        });
+
+        document.querySelectorAll(".nav-links a").forEach(link => {
+            link.addEventListener("click", () => {
+                navLinks.classList.remove("active");
+                menuToggle.classList.remove("active");
+            });
+        });
+
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const projectCards = document.querySelectorAll(".project-card");
+
+        filterButtons.forEach(button => {
+            button.addEventListener("click", () => {
+                filterButtons.forEach(btn => btn.classList.remove("active"));
+                button.classList.add("active");
+
+                const filter = button.getAttribute("data-filter");
+
+                projectCards.forEach(card => {
+                    const category = card.getAttribute("data-category");
+                    card.style.display = filter === "all" || category === filter ? "flex" : "none";
+                });
+            });
+        });
+
+        const scrollProgress = document.getElementById("scroll-progress");
+        const backToTop = document.getElementById("back-to-top");
+
+        window.addEventListener("scroll", () => {
+            const scrollTop = window.scrollY;
+            const documentHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = documentHeight > 0 ? (scrollTop / documentHeight) * 100 : 0;
+
+            scrollProgress.style.width = progress + "%";
+
+            if (scrollTop > 400) {
+                backToTop.classList.add("show");
+            } else {
+                backToTop.classList.remove("show");
+            }
+        });
+
+        backToTop.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        const revealElements = document.querySelectorAll(
+            ".section-heading, .about-content, .skill-card, .project-card, .experience-card, .education-card, .interest-card, .contact-content"
+        );
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add("visible");
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.12 });
+
+        revealElements.forEach(element => {
+            element.classList.add("reveal");
+            observer.observe(element);
+        });
+
+        document.getElementById("current-year").textContent = new Date().getFullYear();
+
+        document.getElementById("contact-form").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const name = document.getElementById("contact-name").value;
+            const email = document.getElementById("contact-email").value;
+            const subject = document.getElementById("contact-subject").value;
+            const message = document.getElementById("contact-message").value;
+
+            const body = `Name: ${name}\nEmail: ${email}\n\n${message}`;
+            const mailtoLink = `mailto:antorbdgx@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+            window.location.href = mailtoLink;
+        });
+    </script>
 
 </body>
 </html>
